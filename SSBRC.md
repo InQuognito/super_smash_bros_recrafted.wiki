@@ -1,0 +1,1 @@
+Welcome to the Super Smash Bros. Re:Crafted wiki! This is going to be a one-stop shop for information regarding fighters and their abilities, tips and tricks for using fighters to their fullest potential, and more!
