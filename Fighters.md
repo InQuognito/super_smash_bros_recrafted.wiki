@@ -35,19 +35,19 @@ Fighters consist of playable characters that all have their own move sets and st
 ***
 
 ### Move Set
-**Melee** - **Master Sword** - The sword that seals the darkness. When Link is at full health, the master sword glows with light. In this state, the Master Sword has increased stats and some unique functions:
+**Melee** - **Master Sword** - The sword that seals the darkness. Link can right-click while crouching to charge up a spin attack! The longer the attack is charged, the stronger it is. When Link is at full health, the master sword glows with light. In this state, the Master Sword has increased stats and some unique functions:
 * Link can right-click to fire a sword beam.
 * Spin attack can charge to higher levels that fire sword beams all around Link!
 
-**Ranged** - **Fireball** - A fast-moving fireball that bounces along the ground and has a chance to burn the opponent.
+**Ranged** - **Fairy Bow** - A standard bow that regains arrows whenever Link respawns.
 
-**Utility** - **Super Jump** - By holding down the crouch key, Mario can charge up a super jump that surpasses even his own exceptional jump boost. This effect is indicated by green particles under the feet. Moving around will reset the charge.
+**Utility** - **Boomerang** - A ranged weapon that, when thrown, can damage foes and pick up items laying around! It always returns to Link, even through walls!
 
-**Passive** - **Jump Boost** - Mario naturally has a very high jump height; Higher than most.
+**Defense** - **Hylian Shield** - Link's iconic shield. It is one of the strongest shields in the game, boasting superior durability over most shields. It can deflect melee attacks and even most ranged projectiles!
 
 ***
 
 ### Tips
-* If positioned correctly, a Fireball can bounce up small hills.
-* Mario's high jump boost and Super Jump ability can allow him to access areas in ways other fighters cannot. Use this to your advantage to find shortcuts!
-* Crouching does not reset the Super Jump charge.
+* Staying at full health as long as possible is the best way to utilize Link. Make good use of the Hylian Shield!
+* Sword beams from a spin attack fire out in the 4(8) cardinal directions, NOT rotated to match Link. Keep this in mind when planning the attack!
+* Boomerang can snatch up ANY item. This includes someone's accidentally dropped weapon, Steve's items, or any other kind of item!
