@@ -1,4 +1,4 @@
-Fighters consist of playable characters that all have their own move sets and strengths. This page will detail all the pieces of information you may need to know in order to use each fighter to their fullest extent!
+Fighters consist of playable characters that all have their own abilities, items and strengths. This page will detail all the pieces of information you may need to know in order to use each fighter to their fullest extent!
 
 # Super Mario Bros.
 ## Bowser
@@ -9,10 +9,12 @@ Fighters consist of playable characters that all have their own move sets and st
 
 ***
 
-### Move Set
-**Melee** - **Drill Claw** - A slow, heavy attack.
+Bowser is a heavy fighter capable of dishing out slow, yet devastating attacks. What he lacks in mobility he makes up for in offensive power, capable of incredible crowd control through his Fire Breath.
 
-**Ranged** - **Fire Breath** - While crouching, Bowser spews fire from his mouth in a large cone in front of him, inflicting intense Burning on all foes. As he uses this ability, its range and power gradually reduces to nothing until he stops and allows it to recharge.
+### Items & Abilities
+**Drill Claw** - A slow, heavy melee attack.
+
+**Fire Breath** - While crouching, Bowser spews fire from his mouth in a large cone in front of him, inflicting intense Burning on all foes. As he uses this ability, its range and power gradually reduces to nothing until he stops and allows it to recharge.
 
 ***
 
@@ -27,14 +29,16 @@ Fighters consist of playable characters that all have their own move sets and st
 
 ***
 
-### Move Set
-**Melee** - **Hammer** - A standard, metal hammer.
+Luigi is similar to Mario in playstyle, although a little more floaty by design. Lacking the high jump but boasting broader mobility options, Luigi is a good compliment to Mario in team battles or a nice alternative to those looking for a more diverse take on mobility. His Frostbite effect compliments his mobility well, as it decreases the mobility of those hit by his attacks, further increasing his edge.
 
-**Ranged** - **Ice Ball** - A slow-moving ball of ice that bounces along the ground and inflicts Frostbite on the opponent.
+### Items & Abilities
+**Hammer** - A standard, metal hammer.
 
-**Utility** - **Feather Jump** - By holding down the crouch key, Luigi can charge up a jump that makes him fall very slowly, allowing him to cross larger gaps. This effect is indicated by green particles under the feet. Moving around will reset the charge.
+**Ice Ball** - A slow-moving ball of ice that bounces along the ground and inflicts Frostbite on the opponent.
 
-**Passive** - **Water Walking** - When sprinting over water, Luigi can hover for just a second, allowing him to cross small gaps of water without falling in.
+**Feather Jump** - By holding down the crouch key, Luigi can charge up a jump that makes him fall very slowly, allowing him to cross larger gaps. This effect is indicated by green particles under the feet. Moving around will reset the charge.
+
+**Water Walking** - When sprinting over water, Luigi can hover for just a second, allowing him to cross small gaps of water without falling in.
 
 ***
 
@@ -49,12 +53,14 @@ Fighters consist of playable characters that all have their own move sets and st
 
 ***
 
-### Move Set
-**Melee** - **Hammer** - A standard, wooden hammer.
+Mario is a fighter well-suited for beginners to the game. With high mobility and average damage output, he is a reliable fighter capable of inflicting Burning on his opponents and jumping out of danger to places more deadly fighters might not be able to easily follow.
 
-**Ranged** - **Fireball** - A fast-moving fireball that bounces along the ground and inflicts Burning on the opponent.
+### Items & Abilities
+**Hammer** - A standard, wooden hammer.
 
-**Utility** - **Super Jump** - By holding down the crouch key, Mario can charge up a super jump that surpasses even his own exceptional jump boost. This effect is indicated by green particles under the feet. Moving around will reset the charge.
+**Fireball** - A fast-moving fireball that bounces along the ground and inflicts Burning on the opponent.
+
+**Super Jump** - By holding down the crouch key, Mario can charge up a super jump that surpasses even his own exceptional jump boost. This effect is indicated by green particles under the feet. Moving around will reset the charge.
 
 ***
 
@@ -72,16 +78,18 @@ Fighters consist of playable characters that all have their own move sets and st
 
 ***
 
-### Move Set
-**Melee** - **Master Sword** - The sword that seals the darkness. Link can right-click while crouching to charge up a spin attack! The longer the attack is charged, the stronger it is. When Link is at full health, the master sword glows with light. In this state, the Master Sword has increased stats and some unique functions:
-* Link can right-click to fire a sword beam.
+Link is a highly capable fighter with abilities to adapt to almost any situation. With his several ranged options each with their own strengths and a defensive shield, Link is prepared for almost any situation he can be thrown into.
+
+### Items & Abilities
+**Master Sword** - The sword that seals the darkness. Link can use it while crouching to charge up a spin attack! The longer the attack is charged, the stronger it is. When Link is at full health, the master sword glows with light. In this state, the Master Sword has increased stats and some unique functions:
+* When used, it fires a sword beam.
 * Spin attack can charge to higher levels that fire sword beams all around Link!
 
-**Ranged** - **Fairy Bow** - A standard bow that regains arrows whenever Link respawns.
+**Fairy Bow** - A standard bow that regains arrows whenever Link respawns.
 
-**Utility** - **Boomerang** - A ranged weapon that, when thrown, can damage foes and pick up items laying around! It always returns to Link, even through walls!
+**Boomerang** - A ranged weapon that, when thrown, can damage foes and pick up items laying around! It always returns to Link, even through walls!
 
-**Defense** - **Hylian Shield** - Link's iconic shield. It is one of the strongest shields in the game, boasting superior durability over most shields. It can deflect melee attacks and even most ranged projectiles!
+**Hylian Shield** - Link's iconic shield. It is one of the strongest shields in the game, boasting superior durability over most shields. It can deflect melee attacks and even most ranged projectiles!
 
 ***
 
@@ -89,3 +97,36 @@ Fighters consist of playable characters that all have their own move sets and st
 * Staying at full health as long as possible is the best way to utilize Link. Make good use of the Hylian Shield!
 * Sword beams from a spin attack fire out in the 4(8) cardinal directions, NOT rotated to match Link. Keep this in mind when planning the attack!
 * Boomerang can snatch up ANY item. This includes someone's accidentally dropped weapon, Steve's items, or any other kind of item!
+
+## Zelda
+### Bio
+>**First Appearance - [FIRST APPEARANCE GOES HERE]**
+>
+>[BIO GOES HERE]
+
+***
+
+Zelda is unique in that her loadout is entirely randomized. This can create a chaotic, but highly adaptive playstyle, as her ability to reroll her inventory can quickly turn the fight in her favor. Zelda has a unique currency system, Rupees, that she gains from getting kills, assists, and also from dying. She can spend them on refreshing her inventory or gaining Great Fairy Blessings.
+
+### Items & Abilities
+**Melee Weapons**
+* **Dagger** - The Dagger strikes quickly at the cost of reduced damage.
+* **Flail** - The Flail is a strong, slow melee weapon that strikes in an arc.
+* **Rapier** - The Rapier is a balanced melee weapon slightly tuned toward speed.
+* **Spear** - The Spear is a balanced melee weapon slightly tuned towards damage.
+
+**Dungeon Items**
+* **Bomb** - Upon use, the bomb primes at the cost of mana. At this point, it can be held until it either explodes or is thrown by using it once more.
+* **Boomerang** - Behaves similarly to Link's Boomerang, except it costs mana and can only pick up one item per throw.
+* **Bow** - Upon use, consumes a small amount of mana to fire an arrow. Comes in three variants:
+  * Default - Standard arrows.
+  * Fire Arrows - Arrows that inflict burning, but costs more mana.
+  * Poison Arrows - Arrows that inflict poison, but costs more mana.
+* **Fire Rod** - Upon use, the fire rod shoots out a fireball that inflicts Burning. If used while crouching, it instead summons a pillar of fire at the crosshair, at the expense of more mana.
+* **Ice Rod** - Upon use, the fire rod shoots out a ball of ice that inflicts Frostbite. If used while crouching, it instead summons a block of ice above the crosshair, at the expense of more mana. The block deals heavy damage but does not inflict Frostbite.
+* **Magic Boomerang** - Similar to the Boomerang, but travels faster and further and can also pick up an infinite amount of items, at the expense of less damage and a higher mana cost.
+* **Red Potion** - Uniquely does not consume mana, but time. Heals Zelda a moderate amount.
+
+***
+
+### Tips
