@@ -14,7 +14,7 @@ _Known around the world as the face of video games, this mustachioed hero uses h
 
 **Ranged** - **Fireball** - A fast-moving fireball that bounces along the ground and has a chance to burn the opponent.
 
-**Utility** - **Super Jump** - By holding down the crouch key, Mario can charge up a super jump that surpasses even his own exceptional jump boost. This effect is indicated by green particles under the feet.
+**Utility** - **Super Jump** - By holding down the crouch key, Mario can charge up a super jump that surpasses even his own exceptional jump boost. This effect is indicated by green particles under the feet. Moving around will reset the charge.
 
 **Passive** - **Jump Boost** - Mario naturally has a very high jump height; Higher than most.
 
@@ -23,3 +23,4 @@ _Known around the world as the face of video games, this mustachioed hero uses h
 ### Tips
 * If positioned correctly, a Fireball can bounce up small hills.
 * Mario's high jump boost and Super Jump ability can allow him to access areas in ways other fighters cannot. Use this to your advantage to find shortcuts!
+* Crouching does not reset the Super Jump charge.
