@@ -1,6 +1,24 @@
 Fighters consist of playable characters that all have their own move sets and strengths. This page will detail all the pieces of information you may need to know in order to use each fighter to their fullest extent!
 
 # Super Mario Bros.
+## Bowser
+### Bio
+>**First Appearance - [FIRST APPEARANCE GOES HERE]**
+>
+>[BIO GOES HERE]
+
+***
+
+### Move Set
+**Melee** - **Drill Claw** - A slow, heavy attack.
+
+**Ranged** - **Fire Breath** - While crouching, Bowser spews fire from his mouth in a large cone in front of him, inflicting intense Burning on all foes. As he uses this ability, its range and power gradually reduces to nothing until he stops and allows it to recharge.
+
+***
+
+### Tips
+* If positioned correctly, an Ice Ball can bounce up small hills.
+
 ## Luigi
 ### Bio
 >**First Appearance - [FIRST APPEARANCE GOES HERE]**
