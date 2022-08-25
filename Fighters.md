@@ -1,6 +1,28 @@
 Fighters consist of playable characters that all have their own move sets and strengths. This page will detail all the pieces of information you may need to know in order to use each fighter to their fullest extent!
 
 # Super Mario Bros.
+## Luigi
+### Bio
+>**First Appearance - [FIRST APPEARANCE GOES HERE]**
+>
+>[BIO GOES HERE]
+
+***
+
+### Move Set
+**Melee** - **Hammer** - A standard, metal hammer.
+
+**Ranged** - **Ice Ball** - A slow-moving ball of ice that bounces along the ground and inflicts Frostbite on the opponent.
+
+**Utility** - **Feather Jump** - By holding down the crouch key, Luigi can charge up a jump that makes him fall very slowly, allowing him to cross larger gaps. This effect is indicated by green particles under the feet. Moving around will reset the charge.
+
+**Passive** - **Water Walking** - When sprinting over water, Luigi can hover for just a second, allowing him to cross small gaps of water without falling in.
+
+***
+
+### Tips
+* If positioned correctly, an Ice Ball can bounce up small hills.
+
 ## Mario
 ### Bio
 >**First Appearance - Donkey Kong (1981)**
@@ -12,7 +34,7 @@ Fighters consist of playable characters that all have their own move sets and st
 ### Move Set
 **Melee** - **Hammer** - A standard, wooden hammer.
 
-**Ranged** - **Fireball** - A fast-moving fireball that bounces along the ground and has a chance to burn the opponent.
+**Ranged** - **Fireball** - A fast-moving fireball that bounces along the ground and inflicts Burning on the opponent.
 
 **Utility** - **Super Jump** - By holding down the crouch key, Mario can charge up a super jump that surpasses even his own exceptional jump boost. This effect is indicated by green particles under the feet. Moving around will reset the charge.
 
