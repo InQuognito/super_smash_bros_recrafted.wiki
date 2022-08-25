@@ -1,4 +1,4 @@
-Fighters consist of playable characters that all have their own move-sets and strengths. This page will detail all the pieces of information you may need to know in order to use each fighter to their fullest extent!
+Fighters consist of playable characters that all have their own move sets and strengths. This page will detail all the pieces of information you may need to know in order to use each fighter to their fullest extent!
 
 # Super Mario Bros.
 ## Mario
@@ -9,7 +9,7 @@ _Known around the world as the face of video games, this mustachioed hero uses h
 
 ***
 
-### Move-Set
+### Move Set
 **Melee** - **Hammer** - A standard, wooden hammer.
 
 **Ranged** - **Fireball** - A fast-moving fireball that bounces along the ground and has a chance to burn the opponent.
