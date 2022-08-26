@@ -18,9 +18,6 @@ Bowser is a heavy fighter capable of dishing out slow, yet devastating attacks. 
 
 ***
 
-### Tips
-* If positioned correctly, an Ice Ball can bounce up small hills.
-
 ## Luigi
 ### Bio
 >**First Appearance - [FIRST APPEARANCE GOES HERE]**
@@ -126,6 +123,19 @@ Zelda is unique in that her loadout is entirely randomized. This can create a ch
 * **Ice Rod** - Upon use, the fire rod shoots out a ball of ice that inflicts Frostbite. If used while crouching, it instead summons a block of ice above the crosshair, at the expense of more mana. The block deals heavy damage but does not inflict Frostbite.
 * **Magic Boomerang** - Similar to the Boomerang, but travels faster and further and can also pick up an infinite amount of items, at the expense of less damage and a higher mana cost.
 * **Red Potion** - Uniquely does not consume mana, but time. Heals Zelda a moderate amount.
+
+**Passive Items**
+* **Goron Locket** - Makes Zelda immune to fire and fire-based attacks while in the inventory.
+* **Mirror Shield** - A shield with very low durability that can deflect projectiles back at their owner.
+* **Nayru's Ring** - Zelda can completely negate the damage from one attack at low health. When this happens, the ring shatters.
+* **Pegasus Anklet** - Increases Zelda's movement speed while in the inventory.
+* **Ring of Blasting** - Makes Zelda immune to explosion damage and makes thrown bombs explode on impact.
+* **Ring of Charisma** - Halves the rupee cost of all functions while in the inventory.
+* **Ring of Risk** - Increases Zelda's strength at low health while in the inventory.
+* **Small Shield** - A shield with fairly low durability. More durability than Mirror Shield, but lacks the reflection properties.
+* **Snorkel** - Gives Zelda water breathing while in the inventory.
+* **Torch of Wisdom** - Gives Zelda night vision and reveals nearby hidden players.
+* **Zora's Flippers** - Gives Zelda dolphin's grace while in the inventory.
 
 ***
 
